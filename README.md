@@ -1,4 +1,4 @@
-# Je sui Hugo Davy Hugo Davy
+# Je suis Hugo Davy 
 
 Étudiant en **BUT Informatique** à l'IUT de Lannion. Passionné par le développement d'application, la création d'IHM, le développement web et logiciel.  🚀
 
